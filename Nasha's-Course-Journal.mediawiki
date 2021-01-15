@@ -3,16 +3,17 @@
 __TOC__
 
 === Course Account Set-Up ===
-Date: Jan 15 2021 <br/>
-Time Estimated: 1 hr
-Time Used: 1.5 hr <br/>
-Activities:
+'''Date:''' Jan 15 2021 <br/>
+'''Time Estimated:''' 1 hr
+'''Time Used:''' 1.5 hr <br/>
+'''Activities:'''
 * Read through and watched the introductory material
 * Set up my wiki
 * Downloaded Docker and pulled the course image and created the container (not sure if this terminology is correct)
 * Should probably watch some more intro videos on Docker to properly understand it --> Youtube!
 
-Conclusions and Outlook:
+
+'''Conclusions and Outlook''':
 Looking forward to refreshing my memory on R and other aspects of coding.  Also interested in learning about other data science tools. 
 
 
