@@ -1,5 +1,7 @@
 = Hello! Welcome to my wiki! =
 
-'''Name:''' Nasha Sethna</br>
-'''Year:''' 4</br>
-'''Programs:''' Cell & Molecular Biology and Biochemistry</br>
+'''Name:''' Nasha Sethna
+
+'''Year:''' 4
+
+'''Programs:''' Cell & Molecular Biology and Biochemistry
