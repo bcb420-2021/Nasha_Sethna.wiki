@@ -10,5 +10,8 @@ Activities: <br/>
 * Read through and watched the introductory material
 * Set up my wiki
 * Downloaded Docker and pulled the course image
-* Should probably watch a video on Docker because I’m not really sure what to do with it...
+* Should probably watch a video on Docker because I’m not really sure what to do with it... <br/>
+Conclusions and Outlook:
+Looking forward to the refreshing my memory on R and other aspects of coding. 
+
 
