@@ -1,1 +1,5 @@
-'''Hello! Welcome to the my wiki!'''
+= Hello! Welcome to my wiki! =
+
+'''Name:''' Nasha Sethna
+'''Year:''' 4
+'''Programs:''' Cell & Molecular Biology and Biochemistry
