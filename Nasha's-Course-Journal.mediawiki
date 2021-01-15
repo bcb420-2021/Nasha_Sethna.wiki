@@ -9,10 +9,10 @@ Time Used: 1.5 hr <br/>
 Activities:
 * Read through and watched the introductory material
 * Set up my wiki
-* Downloaded Docker and pulled the course image
-* Should probably watch a video on Docker because I’m not really sure what to do with it...
+* Downloaded Docker and pulled the course image and created the container (not sure if this terminology is correct)
+* Should probably watch some more intro videos on Docker to properly understand it --> Youtube!
 
 Conclusions and Outlook:
-Looking forward to the refreshing my memory on R and other aspects of coding. 
+Looking forward to refreshing my memory on R and other aspects of coding.  Also interested in learning about other data science tools. 
 
 
