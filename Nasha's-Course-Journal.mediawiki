@@ -1,4 +1,14 @@
 = My Journal =
 
-== Course Account Set-Up ==
-Date: Jan 15 2021
+__TOC__
+
+=== Course Account Set-Up ===
+Date: Jan 15 2021 <br/>
+Time Estimated: 1 hr
+Time Used: 1.5 hr <br/>
+Activities: <br/>
+* Read through and watched the introductory material
+* Set up my wiki
+* Downloaded Docker and pulled the course image
+* Should probably watch a video on Docker because I’m not really sure what to do with it...
+
