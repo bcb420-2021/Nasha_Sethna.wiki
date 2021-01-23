@@ -1,1 +1,10 @@
-= Insights =
+_TOC_
+
+===Intro to course and my thoughts on R===
+ 
+'''Context:''' My thoughts on starting out a new course in R.
+
+'''Insight:''' This is my second course and in R and also my 3rd course that requires coding so I'm still quite a newbie to programming.  I've had to use R for another course I'm taking so I liked the transferrable knowledge.  In general I'm quite excited but a little bit apprehensive because coding doesn't come easily to me at all.  I suppose that's just a consequence of learning a new skill, though.  Only hard work can allow it to come "easily".  Side note: loving the emojis in MediaWiki.  I'm going to try to use them as much as I can 😃 .
+
+📅 Jan 22 2021
+ 
