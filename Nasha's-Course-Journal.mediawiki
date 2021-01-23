@@ -27,7 +27,7 @@ Looking forward to refreshing my memory on R and other aspects of coding.  Also 
 *Important to note that a lot of features of Wiki are not available on the github wikis:
 **templates
 **categories
-**I'm not sure if '{{Vspace}}' is a template but I tried it and there was an error?
+**I'm not sure if Vspace is a template but I tried it and there was an error?
 
 
 '''Conclusions and Outlook''':
