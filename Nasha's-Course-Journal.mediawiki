@@ -95,3 +95,19 @@ Rerunning through the plagiarism principles was a good exercise.  I plan on usin
 
 '''Conclusions and Outlook''':
 Backing up my hard drive made me a little less nervous about my laptop failing on me one day but obviously once I make changes the data on the external drive becomes more and more useless.  Fingers crossed I won't have to use it 🤞 
+
+
+
+=== 1.7 Netiquette ===
+'''Date:''' Jan 22 2021 <br/>
+'''Time Estimated:''' 10 mins
+'''Time Used:''' 20 mins <br/>
+'''Objective:''' Understand and apply principles of netiquette<br/>
+'''Activities:'''
+* Read through the Netiquette text and noted down some less intuitive rules:
+**Be precise and do your homework - ask good questions (explore all the possible remedies you yourself can think of)
+**No screenshots! dput() is useful for this
+**For the self-eval, all 3 scenarios were "bad" for different reasons.  The first because of the screenshot, the second because of hijacking another person's thread, and the last because of the lack of internet decorum.
+
+'''Conclusions and Outlook''':
+Netiquette was one of the modules I remembered quite well from last semester, especially the "no screenshots".  That rule helped me out when using our own discussion forum on Quercus. 
