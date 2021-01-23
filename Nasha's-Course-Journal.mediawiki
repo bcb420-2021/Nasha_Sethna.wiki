@@ -17,3 +17,18 @@ __TOC__
 Looking forward to refreshing my memory on R and other aspects of coding.  Also interested in learning about other data science tools. 
 
 
+
+=== Wiki-Editing ===
+'''Date:''' Jan 22 2021 <br/>
+'''Time Estimated:''' 10 mins
+'''Time Used:''' 15 mins <br/>
+'''Activities:'''
+* Read through and watched the wiki-editing material.  Mostly the same from last semester
+*Important to note that a lot of features of Wiki are not available on the github wikis:
+**templates
+**categories
+**I'm not sure if '{{Vspace}}' is a template but I tried it and there was an error?
+
+
+'''Conclusions and Outlook''':
+Looking forward to refreshing my memory on R and other aspects of coding.  Also interested in learning about other data science tools. 
