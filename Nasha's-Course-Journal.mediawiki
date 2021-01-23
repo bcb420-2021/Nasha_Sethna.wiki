@@ -38,7 +38,7 @@ Need to learn more about the specifics of github wikis.  Hard to get out of the 
 '''Date:''' Jan 22 2021 <br/>
 '''Time Estimated:''' 10 mins
 '''Time Used:''' 15 mins <br/>
-'''Objective:''' Review how to format and what to include in a course journal
+'''Objective:''' Review how to format and what to include in a course journal<br/>
 '''Activities:'''
 * Read through the course journal text and was reminded to add the '''objective''' to this journal entry and the subsequent   Just shows I should go through every section thoroughly (I may not remember as much as I thought).
 
@@ -51,7 +51,7 @@ This time around I plan to be a lot more thorough with my course journal.  Let's
 '''Date:''' Jan 22 2021 <br/>
 '''Time Estimated:''' 10 mins
 '''Time Used:''' 10 mins <br/>
-'''Objective:''' Review the purpose and deliverables for an '''Insights!''' page and create one
+'''Objective:''' Review the purpose and deliverables for an '''Insights!''' page and create one<br/>
 '''Activities:'''
 * Read through the Insights text and created an Insights page of my own
 *I added my first insight for the course regarding how I feel about the intro and coding in general.
