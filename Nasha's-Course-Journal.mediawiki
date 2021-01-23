@@ -110,4 +110,20 @@ Backing up my hard drive made me a little less nervous about my laptop failing o
 **For the self-eval, all 3 scenarios were "bad" for different reasons.  The first because of the screenshot, the second because of hijacking another person's thread, and the last because of the lack of internet decorum.
 
 '''Conclusions and Outlook''':
-Netiquette was one of the modules I remembered quite well from last semester, especially the "no screenshots".  That rule helped me out when using our own discussion forum on Quercus. 
+Netiquette was one of the modules I remembered quite well from last semester, especially the "no screenshots".  That rule helped me out when using our own discussion forum on Quercus.
+
+
+
+=== 1.8 Technical Question ===
+'''Date:''' Jan 22 2021 <br/>
+'''Time Estimated:''' 10 mins
+'''Time Used:''' 20 mins <br/>
+'''Objective:''' Read about and understand how to ask questions about coding online<br/>
+'''Activities:'''
+* Read through the Technical Questions text and noted down some important things about creating reproducible examples:
+**Creating a reproducible example usually isn't from your data itself.  It needs to be '''minimal.'''
+**Use meaningful and specific subject headers (for mailing list and also online forums)
+**Describe your problem in chronological order
+
+'''Conclusions and Outlook''':
+I liked reading through the How to Ask Questions the Smart Way because there is a lot in there that doesn't strike me as "common sense".
