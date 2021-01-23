@@ -82,3 +82,16 @@ This time around I ALSO plan to keep up my Insights! decently well.  I think 1-2
 
 '''Conclusions and Outlook''':
 Rerunning through the plagiarism principles was a good exercise.  I plan on using sources more often this time around because that's actually a very common practice in the "real world", so it's good to review how to properly credit them.
+
+
+
+=== 1.6 Data Backups ===
+'''Date:''' Jan 22 2021 <br/>
+'''Time Estimated:''' 10 mins
+'''Time Used:''' 20 mins <br/>
+'''Objective:''' Learn the necessity and methods of backing up the computer<br/>
+'''Activities:'''
+* Read through the wiki and decided to backup my hard drive on an external drive.  That's what I've always done but obviously there are better options.  I do have an SSD but that doesn't really make me any more sure that it's not going to randomly fail one day.  I'm going to explore some better automatic backup methods.
+
+'''Conclusions and Outlook''':
+Backing up my hard drive made me a little less nervous about my laptop failing on me one day but obviously once I make changes the data on the external drive becomes more and more useless.  Fingers crossed I won't have to use it 🤞 
