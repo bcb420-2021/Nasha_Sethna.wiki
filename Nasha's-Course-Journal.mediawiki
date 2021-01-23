@@ -31,4 +31,4 @@ Looking forward to refreshing my memory on R and other aspects of coding.  Also 
 
 
 '''Conclusions and Outlook''':
-Looking forward to refreshing my memory on R and other aspects of coding.  Also interested in learning about other data science tools. 
+Need to learn more about the specifics of github wikis.  Hard to get out of the habits of "normal" wiki editing, but that'll probably subside.
