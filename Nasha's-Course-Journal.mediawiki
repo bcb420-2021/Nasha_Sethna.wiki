@@ -114,7 +114,7 @@ Netiquette was one of the modules I remembered quite well from last semester, es
 
 
 
-=== 1.8 Technical Question ===
+=== 1.8 Technical Questions ===
 '''Date:''' Jan 22 2021 <br/>
 '''Time Estimated:''' 10 mins
 '''Time Used:''' 20 mins <br/>
@@ -127,3 +127,27 @@ Netiquette was one of the modules I remembered quite well from last semester, es
 
 '''Conclusions and Outlook''':
 I liked reading through the How to Ask Questions the Smart Way because there is a lot in there that doesn't strike me as "common sense".
+
+
+
+=== 1.9 Bioinformatics Information Sources ===
+'''Date:''' Jan 22 2021 <br/>
+'''Time Estimated:''' 10 mins
+'''Time Used:''' 15 mins <br/>
+'''Objective:''' Read about and explore some key bioinformatics information sources<br/>
+'''Activities:'''
+* Read through the Technical Questions text and noted down some important sources that could be of use in the future:
+**http://bioinformatics.ca
+**NCBI (obvious, but still note-worthy)
+**http://iscb.org
+*I visited NAR and found the current Volume: 48, and database volume: gkaa790
+*I visited some other online sources and forums and summarized my thoughts on each:
+**BioStars: It is interesting that there are separate tabs for each type of sequence analysis
+**Reddit: I browsed this recently and there are some cool subreddits, like the ones with various PhD students from different universities collaborating.
+**R-help: This was covered in a previous unit and it interests me how it actually is a mailing list and not a traditional online forum.  I feel like you'd have to have a pretty complicated issue to use this instead of an online forum.
+**Stack Overflow: StackOverflow is our saviour.
+**BioConductor Support: As of now, I don’t know if I’ll have the need to use this resource as it seems to be more for developers
+**Cross Validated: This looks more statistics-focussed, which is useful, as R forums probably won’t have much information on pure statistics issues
+
+'''Conclusions and Outlook''':
+I hope to use some of these sources more often during this round of my R journey.
