@@ -1,7 +1,9 @@
-= Hello! Welcome to my wiki! =
+= Hello! Welcome to my Wiki! =
 
 '''Name:''' Nasha Sethna
 
 '''Year:''' 4
 
 '''Programs:''' Cell & Molecular Biology and Biochemistry
+
+'''✉️Email:''' nasha.sethna@mail.utoronto.ca
