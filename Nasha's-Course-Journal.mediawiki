@@ -220,6 +220,40 @@ This module was a good reminder of some of the key R help strategies.
 
 
 
+=== 2.5 Basic R Syntax ===
+'''Date:''' Jan 25 2021 <br/>
+'''Time Estimated:''' 15 mins
+'''Time Used:''' 20 mins <br/>
+'''Objective:''' Review some R syntax basics, specifically operators<br/>
+'''Activities:'''
+* Read through the R Syntax text and noted down some important things:
+**<code>dplyr::between(number, range1, range2)</code> is what I used to check if a number fell within a range
+**<code>%/% and %%</code> are integer division and remainder of integer division, respectively
+**<code>|</code> is "or"
+**Interesting this is about the range question was that I thought I could use "in" like Python (or at least I remember that working in Python) but R's "in" doesn't seem to work that way
+
+'''Conclusions and Outlook''':
+I reviewed some key R syntax concepts and noted down the things I'm likely to forget, but besides that everything is decently straightforward (for now 😬)
+
+
+
+=== 2.6 R Scalars and Vectors ===
+'''Date:''' Jan 25 2021 <br/>
+'''Time Estimated:''' 20 mins
+'''Time Used:''' 30 mins <br/>
+'''Objective:''' Review the concepts and applications of scalars and vectors in R<br/>
+'''Activities:'''
+* Read through the R Scalars and Vectors text and noted down some important concepts:
+**<code>dplyr::between(number, range1, range2)</code> is what I used to check if a number fell within a range
+**<code>%/% and %%</code> are integer division and remainder of integer division, respectively
+**<code>|</code> is "or"
+**Interesting this is about the range question was that I thought I could use "in" like Python (or at least I remember that working in Python) but R's "in" doesn't seem to work that way
+
+'''Conclusions and Outlook''':
+I reviewed some key R syntax concepts and noted down the things I'm likely to forget, but besides that everything is decently straightforward (for now 😬)
+
+
+
 == 3. Bioinformatics Basics ==
 === 3.1 Abstractions for Bioinformatics ===
 '''Date:''' Jan 24 2021 <br/>
