@@ -167,3 +167,20 @@ I hope to use some of these sources more often during this round of my R journey
 
 '''Conclusions and Outlook''':
 This module was more package-heavy than I remember but it was still a good review for some key concepts.
+
+
+
+== 3. Bioinformatics Basics ==
+=== 3.1 Abstractions for Bioinformatics ===
+'''Date:''' Jan 24 2021 <br/>
+'''Time Estimated:''' 10 mins
+'''Time Used:''' 10 mins <br/>
+'''Objective:''' Learn about abstractions for bioinformatics<br/>
+'''Activities:'''
+*I read the abstractions for bioinformatics notes and noted down some key concepts:
+**Abstractions are concepts that map to biological entities in a meaningful way, which we can represent in a computer.
+**Once the abstraction is defined, it is simple to come up with additional rules ("formulas", or "algorithms") that can be used to compute properties and compare them.
+**An even bigger problem – something we encounter frequently in bioinformatics – is the stability of labels: if identifiers are not stable over time, cross-references to that identifier fail.
+
+'''Conclusions and Outlook''':
+This module was more package-heavy than I remember but it was still a good review for some key concepts.
