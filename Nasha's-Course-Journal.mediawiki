@@ -2,7 +2,7 @@
 
 __TOC__
 
-== 1 Basic Course Prep ==
+== 1. Basic Course Prep ==
 === 1.1 Course Account Set-Up ===
 '''Date:''' Jan 15 2021 <br/>
 '''Time Estimated:''' 1 hr
@@ -151,3 +151,19 @@ I liked reading through the How to Ask Questions the Smart Way because there is 
 
 '''Conclusions and Outlook''':
 I hope to use some of these sources more often during this round of my R journey.
+
+
+== 2. R Basics ==
+=== 2.1 Installing R ===
+'''Date:''' Jan 24 2021 <br/>
+'''Time Estimated:''' 15 mins
+'''Time Used:''' 30 mins <br/>
+'''Objective:''' Install R and docker and do some prelim coding<br/>
+'''Activities:'''
+* Read through the Installing R text and noted down some important concepts:
+**<code>library()</code> whenever you download a new package to "unpack" all the functions
+**<code>requireNamespace()</code> to check if a function is downloaded.
+**<code>seqinr::aaindex</code> is a list of 544 physiochemical and biological properties of the 20 AAs
+
+'''Conclusions and Outlook''':
+This module was more package-heavy than I remember but it was still a good review for some key concepts.
