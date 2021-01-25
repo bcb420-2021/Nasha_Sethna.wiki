@@ -170,6 +170,56 @@ This module was more package-heavy than I remember but it was still a good revie
 
 
 
+=== 2.2 Setting Up R ===
+'''Date:''' Jan 25 2021 <br/>
+'''Time Estimated:''' 15 mins
+'''Time Used:''' 15 mins <br/>
+'''Objective:''' Learn about the R workspace and how to add and remove items<br/>
+'''Activities:'''
+* Read through the Setting Up R text and noted down some important concepts:
+**<code>ls()</code> to see what's in your workspace
+**<code>rm()</code> with the argument of what you want to remove in your workspace
+**to remove everything in your workspace, you can use the broom or <code>rm(list=setdiff(ls(), "task_counter"))</code>
+
+'''Conclusions and Outlook''':
+I used to just redefine variables or use the broom, so it was nice to know how to work with the workspace a little bit better.
+
+
+
+=== 2.3 R Console, Notebooks, and Scripts ===
+'''Date:''' Jan 25 2021 <br/>
+'''Time Estimated:''' 15 mins
+'''Time Used:''' 10 mins <br/>
+'''Objective:''' Learn about the different R panes and ways to work with R<br/>
+'''Activities:'''
+* Read through the Console, Scripts and Notebooks text and noted down some important concepts, specifically about RNotebooks, which I am not entirely familiar with:
+**You can immediately reproduce the entire analysis from start to finish, simply by rerunning the RNotebook with different defined parameters
+**The RNotebook is an accurate record of a procedure so you know exactly what you have done;
+**You add text, figures, explanations, table of contents, references..., to record what you were thinking when you developed it;
+**You can reuse parts easily, thus making new analyses quick to develop;
+**If you keep an RNotebook under version control, you can return to previous versions and undo errors.
+
+'''Conclusions and Outlook''':
+I tried using an R Notebook at the beginning of this section of review, though it was a little difficult for me to navigate, so right now I'm sticking to scripts for the review, but I think it'll be really useful for me to use an RNotebook for the 3 assignments of the course.
+
+
+
+=== 2.4 R Help ===
+'''Date:''' Jan 25 2021 <br/>
+'''Time Estimated:''' 15 mins
+'''Time Used:''' 10 mins <br/>
+'''Objective:''' Learn about the different R panes and ways to work with R<br/>
+'''Activities:'''
+* Read through the R help text and noted down some internal R help utilities and functions:
+**<code>help() and ?</code> do the same thing
+**<code>apropos()</code> is not case-sensitive and takes strings as arguments and you can use "^___" for "starts with" and "___$" for ends with and it returns all functions with the string in question.
+**<code>??</code> allows for more targetted searching
+
+'''Conclusions and Outlook''':
+This module was a good reminder of some of the key R help strategies.
+
+
+
 == 3. Bioinformatics Basics ==
 === 3.1 Abstractions for Bioinformatics ===
 '''Date:''' Jan 24 2021 <br/>
@@ -183,4 +233,4 @@ This module was more package-heavy than I remember but it was still a good revie
 **An even bigger problem – something we encounter frequently in bioinformatics – is the stability of labels: if identifiers are not stable over time, cross-references to that identifier fail.
 
 '''Conclusions and Outlook''':
-This module was more package-heavy than I remember but it was still a good review for some key concepts.
+This module was a good review of some key abstractions concepts.
