@@ -389,6 +389,11 @@ I reviewed some key concepts for functions in R.  There were some interesting co
 '''Activities:'''
 *Read through the R Plots text and noted down some important things:
 **<code>rnorm</code> is the normal distribution
+**parameters for seq() are as follows<code>seq(from = 1, to = 1, by = 1)</code>. There are more parameters than this but for our purposes we need to know these 3. <code>seq()</code> can be used to specify breakpoints in Rplots with <code>breaks = seq()</code>
+**<code> col = </code> in parameters is used to colour the plot.  You can colour by name or number.  There's an extensive list for each.  For name you have to use "".
+**A cool colour function for better visualization is <code>col = densCols(x, y)</code> which shows the density of points in one spot with a darker or lighter shade.  There are also builtin palettes such as rainbow() or heat.colours()
+**<code>xlim(left, right)</code> helps define axes and <code>xlab()</code> puts axes labels.  Same goes for the y versions of those.
+**<code>cex()</code> denotes the size of the text labels.  <code>cex.main, cex.lab, cex.sub</code> are all used for different parts of the plot.
 
 '''Conclusions and Outlook''':
 I reviewed some key concepts for plots in R.  I have now come to the end of the "formal" R learning curve.  I'd like to say most of it was review but a lot of it was reminding myself of things I '''thought''' I knew off the top of my head.
