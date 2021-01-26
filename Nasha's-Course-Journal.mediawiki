@@ -274,8 +274,8 @@ I reviewed some key R concepts related to scalars and vectors and feel more comf
 *Read through the R Data frames text and noted down some important things:
 **'''REMEMBER:''' Each column in the data frame must consist of elements of the same type.  Rows can differ.  '''This differs from elements in a matrix or array, which all have to be the same, quite like vectors.'''
 **<code>rownames()</code> is good to use for data frames
-**use <code>rbind(x, data.frame(....))</code) to add rows rather than the c() function
-**<code>cbind()</code) does '''NOT''' work the same way. Just use c() there
+**use <code>rbind(x, data.frame(....))</code> to add rows rather than the c() function
+**<code>cbind()</code> does '''NOT''' work the same way. Just use c() there
 
 '''Conclusions and Outlook''':
 I reviewed some key concepts for data frames.  I'm much more comfortable with them and know how to create, expand, delete elements, and name elements within them.
@@ -310,8 +310,8 @@ I reviewed some key concepts for lists.  I'm much more comfortable with them and
 *Read through the R Data frames text and noted down some important things:
 **'''REMEMBER:''' Each column in the data frame must consist of elements of the same type.  Rows can differ.  '''This differs from elements in a matrix or array, which all have to be the same, quite like vectors.'''
 **<code>rownames()</code> is good to use for data frames
-**use <code>rbind(x, data.frame(....))</code) to add rows rather than the c() function
-**<code>cbind()</code) does '''NOT''' work the same way. Just use c() there
+**use <code>rbind(x, data.frame(....))</code> to add rows rather than the c() function
+**<code>cbind()</code> does '''NOT''' work the same way. Just use c() there
 
 '''Conclusions and Outlook''':
 I reviewed some key concepts for data frames.  I'm much more comfortable with them and know how to create, expand, delete elements, and name elements within them.
