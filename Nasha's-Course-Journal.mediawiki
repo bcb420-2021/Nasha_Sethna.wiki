@@ -293,7 +293,8 @@ I reviewed some key concepts for data frames.  I'm much more comfortable with th
 **Creating a list of lists is the way to make a versatile database out of your data.  You can do this by:
 **<code>plasmidDB <- list()</code> and then <code>plasmidDB[["pUC19"]] <- pUC19(existing list)</code>
 **to retrieve specific items from a list, use <code>apply</code>, which iterates over all elements in the list <code>lapply(plasmidDB, function(x) { return(x$ori) })</code>.  <code>unlist()</code> this expression to unlist the result.
-**<code>strsplit(x, "element")</code> is also a function introduced here.  It splits a character vector by a specified element in the second argument.  You need to specify a separator, even just "" is fine, it will split everything by letter.  Interestingly, whenever I split by a letter in the character vector, that letter disappears from the statement.  When you split by something that isn't in the vector, the list stays the same.  Also, use <code>unlist(strsplit(x, sep))</code> in order to compress your output.  Usually it's a list.
+**<code>strsplit(x, "element")</code> is also a function introduced here.  It splits a character vector by a specified element in the second argument. 
+You need to specify a separator, even just "" is fine, it will split everything by letter.  Interestingly, whenever I split by a letter in the character vector, that letter disappears from the statement.  When you split by something that isn't in the vector, the list stays the same.  Also, use <code>unlist(strsplit(x, sep))</code> in order to compress your output.  Usually it's a list.
 
 '''Conclusions and Outlook''':
 I reviewed some key concepts for lists.  I'm much more comfortable with them and know how to create, expand, delete elements, and names elements within them.  I think data frames are probably better in general for storing data because subsetting is easier and they're more structured.
