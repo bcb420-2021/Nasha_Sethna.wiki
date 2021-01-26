@@ -240,17 +240,28 @@ I reviewed some key R syntax concepts and noted down the things I'm likely to fo
 === 2.6 R Scalars and Vectors ===
 '''Date:''' Jan 25 2021 <br/>
 '''Time Estimated:''' 20 mins
-'''Time Used:''' 30 mins <br/>
+'''Time Used:''' 40 mins <br/>
 '''Objective:''' Review the concepts and applications of scalars and vectors in R<br/>
 '''Activities:'''
 * Read through the R Scalars and Vectors text and noted down some important concepts:
-**<code>dplyr::between(number, range1, range2)</code> is what I used to check if a number fell within a range
-**<code>%/% and %%</code> are integer division and remainder of integer division, respectively
-**<code>|</code> is "or"
-**Interesting this is about the range question was that I thought I could use "in" like Python (or at least I remember that working in Python) but R's "in" doesn't seem to work that way
+**remember the differences between integers and double-precision floating-point numbers.  Add the "L" after integers to make them integers unless they are in a vector assigned from a range like 1:10.  Even when you use the c() function you need to use the L.
+**all elements of a vector must be the same type.  So when I tried this <code>b<-c(1.24, 3L)</code>, SILENT COERCION occurred, where the integer was changed to a double.  From what it seems, if there is a character in the vector, everything will be converted to a string during coercion.  In other cases, it depends.
+**when excluding elements when indexing (using [] to retrieve element) use the - sign.  Use parenthesis <code>[-(1:4)]</code> for a range such as this which excludes the first 4 elements.
+**You can also do something link this for subsetting all elements above a certain value <code>b[b>4]</code>
+**You can also subset by Boolean like this <code>(1:20)[c(TRUE, FALSE)]</code> which returns each odd number because it returns all the "TRUE" elements which come in the odd-numbered position.  If we did <code>(1:20)[c(FALSE,TRUE)]</code> it would return all the even-numbered ones.
+**You can also subset by name, if a vector has named elements.  This is quite useful for data frames and lists and such, which have named columns and rows
+**REMEMBER <code>[</code> is an operator: it operates on whatever is on the left of it
+**<code>summary()</code> returns the basic stats of a vector
+**You can easily extend a vector by just assigning it's new index a value. You can also modify indexes this way
+**'''ERROR ALERT!''' Some functions substitute a range when they receive vector of length 1.  For example, I tried <code>seq(1:4)</code>, which of course returned 1 2 3 4.  However when I tried <code>seq(4)</code>, this ALSO returned 1 2 3 4.  Other functions like this are <code>sample(), diag(). runif()</code>.  Apparently this is only a true for R and has caused multiple errors.  Weird that no one thought to fix it?
+**When we want to create a matrix, we use the <code>dim()</code> function, which in and of itself returns the dimensions of the argument.  It will return <code>NULL</code> when it is a normal vector.  When we want to create a matrix we can assign new dimensions using <code>dim(x)<- c(2,6)</code>. The product of the c() must be equal to the length of the original vector.  The first argument of the c() is the vertical (rows) and the second is the horizontal (columns).  nrow() and ncol() can tell you the dim() answers separately.
+**As an alternative to dim(), matrices can be defined using the matrix() or array() functions (see there), or "glued" together from vectors by rows or columns, using the rbind() or cbind() functions respectively.  You can assign <code><-</code> names of columns and rows when you rbind() or cbind() them.
+**When you extend dimensions, you go down by row first.  So x = 1:10 with dim(x) <- c(2,5) will look like...
+**1 3 5 7 9
+**2 4 6 8 10
 
 '''Conclusions and Outlook''':
-I reviewed some key R syntax concepts and noted down the things I'm likely to forget, but besides that everything is decently straightforward (for now 😬)
+I reviewed some key R concepts related to scalars and vectors and feel more comfortable with them now.  I'm also more comfortable with subsetting matrices now.
 
 
 
