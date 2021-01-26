@@ -300,6 +300,23 @@ I reviewed some key concepts for lists.  I'm much more comfortable with them and
 
 
 
+=== 2.9 Subsetting and Filtering R Object ===
+'''Date:''' Jan 25 2021 <br/>
+'''Time Estimated:''' 30 mins
+'''Time Used:''' 30 mins <br/>
+'''Objective:''' Review what data frames are in R and learn how to work with them<br/>
+'''Activities:'''
+*Read through the R Data frames text and noted down some important things:
+**'''REMEMBER:''' Each column in the data frame must consist of elements of the same type.  Rows can differ.  '''This differs from elements in a matrix or array, which all have to be the same, quite like vectors.'''
+**<code>rownames()</code> is good to use for data frames
+**use <code>rbind(x, data.frame(....))</code) to add rows rather than the c() function
+**<code>cbind()</code) does '''NOT''' work the same way. Just use c() there
+
+'''Conclusions and Outlook''':
+I reviewed some key concepts for data frames.  I'm much more comfortable with them and know how to create, expand, delete elements, and name elements within them.
+
+
+
 == 3. Bioinformatics Basics ==
 === 3.1 Abstractions for Bioinformatics ===
 '''Date:''' Jan 24 2021 <br/>
