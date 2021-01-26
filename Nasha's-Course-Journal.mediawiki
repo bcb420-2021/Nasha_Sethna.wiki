@@ -160,7 +160,7 @@ I hope to use some of these sources more often during this round of my R journey
 '''Time Used:''' 30 mins <br/>
 '''Objective:''' Install R and docker and do some prelim coding<br/>
 '''Activities:'''
-* Read through the Installing R text and noted down some important concepts:
+*Read through the Installing R text and noted down some important concepts:
 **<code>library()</code> whenever you download a new package to "unpack" all the functions
 **<code>requireNamespace()</code> to check if a function is downloaded.
 **<code>seqinr::aaindex</code> is a list of 544 physiochemical and biological properties of the 20 AAs
@@ -176,7 +176,7 @@ This module was more package-heavy than I remember but it was still a good revie
 '''Time Used:''' 15 mins <br/>
 '''Objective:''' Learn about the R workspace and how to add and remove items<br/>
 '''Activities:'''
-* Read through the Setting Up R text and noted down some important concepts:
+*Read through the Setting Up R text and noted down some important concepts:
 **<code>ls()</code> to see what's in your workspace
 **<code>rm()</code> with the argument of what you want to remove in your workspace
 **to remove everything in your workspace, you can use the broom or <code>rm(list=setdiff(ls(), "task_counter"))</code>
@@ -192,7 +192,7 @@ I used to just redefine variables or use the broom, so it was nice to know how t
 '''Time Used:''' 10 mins <br/>
 '''Objective:''' Learn about the different R panes and ways to work with R<br/>
 '''Activities:'''
-* Read through the Console, Scripts and Notebooks text and noted down some important concepts, specifically about RNotebooks, which I am not entirely familiar with:
+*Read through the Console, Scripts and Notebooks text and noted down some important concepts, specifically about RNotebooks, which I am not entirely familiar with:
 **You can immediately reproduce the entire analysis from start to finish, simply by rerunning the RNotebook with different defined parameters
 **The RNotebook is an accurate record of a procedure so you know exactly what you have done;
 **You add text, figures, explanations, table of contents, references..., to record what you were thinking when you developed it;
@@ -210,7 +210,7 @@ I tried using an R Notebook at the beginning of this section of review, though i
 '''Time Used:''' 10 mins <br/>
 '''Objective:''' Learn about the different R panes and ways to work with R<br/>
 '''Activities:'''
-* Read through the R help text and noted down some internal R help utilities and functions:
+*Read through the R help text and noted down some internal R help utilities and functions:
 **<code>help() and ?</code> do the same thing
 **<code>apropos()</code> is not case-sensitive and takes strings as arguments and you can use "^___" for "starts with" and "___$" for ends with and it returns all functions with the string in question.
 **<code>??</code> allows for more targetted searching
@@ -226,7 +226,7 @@ This module was a good reminder of some of the key R help strategies.
 '''Time Used:''' 20 mins <br/>
 '''Objective:''' Review some R syntax basics, specifically operators<br/>
 '''Activities:'''
-* Read through the R Syntax text and noted down some important things:
+*Read through the R Syntax text and noted down some important things:
 **<code>dplyr::between(number, range1, range2)</code> is what I used to check if a number fell within a range
 **<code>%/% and %%</code> are integer division and remainder of integer division, respectively
 **<code>|</code> is "or"
@@ -243,7 +243,7 @@ I reviewed some key R syntax concepts and noted down the things I'm likely to fo
 '''Time Used:''' 1 hr <br/>
 '''Objective:''' Review the concepts and applications of scalars and vectors in R<br/>
 '''Activities:'''
-* Read through the R Scalars and Vectors text and noted down some important concepts:
+*Read through the R Scalars and Vectors text and noted down some important concepts:
 **remember the differences between integers and double-precision floating-point numbers.  Add the "L" after integers to make them integers unless they are in a vector assigned from a range like 1:10.  Even when you use the c() function you need to use the L.
 **all elements of a vector must be the same type.  So when I tried this <code>b<-c(1.24, 3L)</code>, SILENT COERCION occurred, where the integer was changed to a double.  From what it seems, if there is a character in the vector, everything will be converted to a string during coercion.  In other cases, it depends.
 **when excluding elements when indexing (using [] to retrieve element) use the - sign.  Use parenthesis <code>[-(1:4)]</code> for a range such as this which excludes the first 4 elements.
@@ -271,7 +271,7 @@ I reviewed some key R concepts related to scalars and vectors and feel more comf
 '''Time Used:''' 30 mins <br/>
 '''Objective:''' Review what data frames are in R and learn how to work with them<br/>
 '''Activities:'''
-* Read through the R Data frames text and noted down some important things:
+*Read through the R Data frames text and noted down some important things:
 **'''REMEMBER:''' Each column in the data frame must consist of elements of the same type.  Rows can differ.  '''This differs from elements in a matrix or array, which all have to be the same, quite like vectors.'''
 **<code>rownames()</code> is good to use for data frames
 **use <code>rbind(x, data.frame(....))</code) to add rows rather than the c() function
@@ -288,7 +288,7 @@ I reviewed some key concepts for data frames.  I'm much more comfortable with th
 '''Time Used:''' 20 mins <br/>
 '''Objective:''' Review what data frames are in R<br/>
 '''Activities:'''
-* Read through the R Lists text and noted down some important things:
+*Read through the R Lists text and noted down some important things:
 **Lists seem to be the most versatile of the data structures in R.  They can have elements of any type in any order.
 **Creating a list of lists is the way to make a versatile database out of your data.  You can do this by:
 **<code>plasmidDB <- list()</code> and then <code>plasmidDB[["pUC19"]] <- pUC19(existing list)</code>
