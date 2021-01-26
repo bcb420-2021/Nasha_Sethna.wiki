@@ -294,24 +294,33 @@ I reviewed some key concepts for data frames.  I'm much more comfortable with th
 **<code>plasmidDB <- list()</code> and then <code>plasmidDB[["pUC19"]] <- pUC19(existing list)</code>
 **to retrieve specific items from a list, use <code>apply</code>, which iterates over all elements in the list <code>lapply(plasmidDB, function(x) { return(x$ori) })</code>.  <code>unlist()</code> this expression to unlist the result.
 **<code>strsplit(x, "element")</code> is also a function introduced here.  It splits a character vector by a specified element in the second argument. 
-You need to specify a separator, even just "" is fine, it will split everything by letter.  Interestingly, whenever I split by a letter in the character vector, that letter disappears from the statement.  When you split by something that isn't in the vector, the list stays the same.  Also, use <code>unlist(strsplit(x, sep))</code> in order to compress your output.  Usually it's a list.
+**You need to specify a separator, even just "" is fine, it will split everything by letter.  Interestingly, whenever I split by a letter in the character vector, that letter disappears from the statement.  When you split by something that isn't in the vector, the list stays the same.  Also, use <code>unlist(strsplit(x, sep))</code> in order to compress your output.  Usually it's a list.
 
 '''Conclusions and Outlook''':
-I reviewed some key concepts for lists.  I'm much more comfortable with them and know how to create, expand, delete elements, and names elements within them.  I think data frames are probably better in general for storing data because subsetting is easier and they're more structured.
+I reviewed some key concepts for lists.  I'm much more comfortable with them and know how to create, expand, delete elements, and names elements within them.  I think data frames are probably better in general for storing data because subsetting is easier and they're more structured.  Lists are more confusing to navigate, at least for a beginner.
 
 
 
 === 2.9 Subsetting and Filtering R Object ===
 '''Date:''' Jan 25 2021 <br/>
 '''Time Estimated:''' 30 mins
-'''Time Used:''' 30 mins <br/>
+'''Time Used:''' 40 mins <br/>
 '''Objective:''' Review what data frames are in R and learn how to work with them<br/>
 '''Activities:'''
-*Read through the R Data frames text and noted down some important things:
-**'''REMEMBER:''' Each column in the data frame must consist of elements of the same type.  Rows can differ.  '''This differs from elements in a matrix or array, which all have to be the same, quite like vectors.'''
-**<code>rownames()</code> is good to use for data frames
-**use <code>rbind(x, data.frame(....))</code> to add rows rather than the c() function
-**<code>cbind()</code> does '''NOT''' work the same way. Just use c() there
+*Read through the R Subsetting text and noted down some important things:
+**<code>[ ]</code> "extracts" one or more elements defined within the brackets.  For data frames, you can specify named elements with this, both rows and columns.
+**<code>[[ ]]</code> "extracts" a single element defined within the brackets.  I've noticed this only works with named columns, but numerically with both rows and columns.
+**<code>$</code> "extracts" a single named element. I've noticed with data frames this only really works with columns
+**you can use logical in subsetting expression <code>plasmidData$Name[plasmidData$Ori != "ColE1"]</code>
+**don't use sort() to sort values in a certain way. Use <code>order()</code>
+**<code>grep(substring, data structure)</code> returns a vector of the indices where you can find the substring of choice.  You can then retrieve these indices by enclosing <code>[]</code> around the grep() expression
+**<code>grepl()</code> returns a logical corresponding to each of the indices. You can use this with an if statement to print specific items or for other things.
+**<code> %in% </code> is for finding more than one type of thing in a vector, etc.  You can specify a vector of strings (let's call is Vec) and then check for the strings in the dataframe (we'll call it data) <code>data[ , 3] %in% Vec</code>. You can just check data alone, but it won't specify columns without the [].
+**Another thing to note here is the <code>"^string" and "string$"</code> for <code>grep()</code>.  Useful to subset things that start and end with a certain substring.
+**Last thing: 3 functions to know:
+***<code>which(dat$type=="centipede")</code> Use a logical here as the only argument.  Returns the indices.
+***<code>unique(column)</code> returns all the unique elements only once within the specified vector, etc.
+***<code>duplicated</code> returns a boolean vector.  You can pull actual elements by enclosing [] around it.
 
 '''Conclusions and Outlook''':
 I reviewed some key concepts for data frames.  I'm much more comfortable with them and know how to create, expand, delete elements, and name elements within them.
