@@ -240,7 +240,7 @@ I reviewed some key R syntax concepts and noted down the things I'm likely to fo
 === 2.6 R Scalars and Vectors ===
 '''Date:''' Jan 25 2021 <br/>
 '''Time Estimated:''' 20 mins
-'''Time Used:''' 40 mins <br/>
+'''Time Used:''' 1 hr <br/>
 '''Objective:''' Review the concepts and applications of scalars and vectors in R<br/>
 '''Activities:'''
 * Read through the R Scalars and Vectors text and noted down some important concepts:
@@ -262,6 +262,41 @@ I reviewed some key R syntax concepts and noted down the things I'm likely to fo
 
 '''Conclusions and Outlook''':
 I reviewed some key R concepts related to scalars and vectors and feel more comfortable with them now.  I'm also more comfortable with subsetting matrices now.
+
+
+
+=== 2.7 R Data Frames ===
+'''Date:''' Jan 25 2021 <br/>
+'''Time Estimated:''' 30 mins
+'''Time Used:''' 30 mins <br/>
+'''Objective:''' Review what data frames are in R and learn how to work with them<br/>
+'''Activities:'''
+* Read through the R Data frames text and noted down some important things:
+**'''REMEMBER:''' Each column in the data frame must consist of elements of the same type.  Rows can differ.  '''This differs from elements in a matrix or array, which all have to be the same, quite like vectors.'''
+**<code>rownames()</code> is good to use for data frames
+**use <code>rbind(x, data.frame(....))</code) to add rows rather than the c() function
+**<code>cbind()</code) does '''NOT''' work the same way. Just use c() there
+
+'''Conclusions and Outlook''':
+I reviewed some key concepts for data frames.  I'm much more comfortable with them and know how to create, expand, delete elements, and name elements within them.
+
+
+
+=== 2.8 R Lists ===
+'''Date:''' Jan 25 2021 <br/>
+'''Time Estimated:''' 20 mins
+'''Time Used:''' 20 mins <br/>
+'''Objective:''' Review what data frames are in R<br/>
+'''Activities:'''
+* Read through the R Lists text and noted down some important things:
+**Lists seem to be the most versatile of the data structures in R.  They can have elements of any type in any order.
+**Creating a list of lists is the way to make a versatile database out of your data.  You can do this by:
+**<code>plasmidDB <- list()</code> and then <code>plasmidDB[["pUC19"]] <- pUC19(existing list)</code>
+**to retrieve specific items from a list, use <code>apply</code>, which iterates over all elements in the list <code>lapply(plasmidDB, function(x) { return(x$ori) })</code>.  <code>unlist()</code> this expression to unlist the result.
+**<code>strsplit(x, "element")</code> is also a function introduced here.  It splits a character vector by a specified element in the second argument.  You need to specify a separator, even just "" is fine, it will split everything by letter.  Interestingly, whenever I split by a letter in the character vector, that letter disappears from the statement.  When you split by something that isn't in the vector, the list stays the same.  Also, use <code>unlist(strsplit(x, sep))</code> in order to compress your output.  Usually it's a list.
+
+'''Conclusions and Outlook''':
+I reviewed some key concepts for lists.  I'm much more comfortable with them and know how to create, expand, delete elements, and names elements within them.  I think data frames are probably better in general for storing data because subsetting is easier and they're more structured.
 
 
 
