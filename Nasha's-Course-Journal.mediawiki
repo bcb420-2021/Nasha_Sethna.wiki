@@ -304,8 +304,8 @@ I reviewed some key concepts for lists.  I'm much more comfortable with them and
 === 2.9 Subsetting and Filtering R Object ===
 '''Date:''' Jan 25 2021 <br/>
 '''Time Estimated:''' 30 mins
-'''Time Used:''' 40 mins <br/>
-'''Objective:''' Review what data frames are in R and learn how to work with them<br/>
+'''Time Used:''' 1 hr <br/>
+'''Objective:''' Review different subsetting techniques and the useful shortcuts<br/>
 '''Activities:'''
 *Read through the R Subsetting text and noted down some important things:
 **<code>[ ]</code> "extracts" one or more elements defined within the brackets.  For data frames, you can specify named elements with this, both rows and columns.
@@ -323,7 +323,95 @@ I reviewed some key concepts for lists.  I'm much more comfortable with them and
 ***<code>duplicated</code> returns a boolean vector.  You can pull actual elements by enclosing [] around it.
 
 '''Conclusions and Outlook''':
-I reviewed some key concepts for data frames.  I'm much more comfortable with them and know how to create, expand, delete elements, and name elements within them.
+Subsetting makes a lot more sense to me now.  I have to remember to enclose named elements in <code>""</code>, because that produces a lot of errors, but besides that, it's all making a lot more sense now.
+
+
+
+=== 2.10 R Control Structures ===
+'''Date:''' Jan 25 2021 <br/>
+'''Time Estimated:''' 30 mins
+'''Time Used:''' 10 mins <br/>
+'''Objective:''' Review if statements, for and while loops<br/>
+'''Activities:'''
+*Read through the R Control structures text quickly this time because control structures are one of the only things I'm really comfortable with.  For my own use, I'm just going to note down the syntax real quick, because the different brackets still trip me up sometimes...
+**if statements
+<code>if (<conditional expression evaluates to TRUE>) {
+    <execute this block>
+} else if (<expression evaluates to TRUE>) {
+    <execute this block>
+} else {
+    <execute this block>
+}</code>
+**for loops:
+<code>for (i in 1:10) {
+    print(c(i, i^2, i^3))
+}</code>
+**while loops are the same as above
+*Some other important things to note are:
+**<code>is.integer()</code> and similar functions are important for if statements
+**Remember vectorized operators like <code>&&</code> and <code>||</code> because they are useful for vectors. I you use the non-vectorized versions of these on a vector, you'll get a vector of results.
+**<code>ifelse()</code> is vectorized!
+**<code>seq_along()</code> should be used to iterate over vectors because it creates a vector of indices to iterate over in the for loop
+
+'''Conclusions and Outlook''':
+I reviewed some key concepts for control structures.  It was good to remind myself of the syntax for loops and if statements.
+
+
+
+=== 2.11 R Functions ===
+'''Date:''' Jan 25 2021 <br/>
+'''Time Estimated:''' 30 mins
+'''Time Used:''' 30 mins <br/>
+'''Objective:''' Review how to create functions and what built-in ones they are and how they work<br/>
+'''Activities:'''
+*Read through the R Functions text and noted down some important things:
+**a basic function definition looks like this:
+<code><myName> <- function(<myArguments>) {
+  # <documentation!>
+    result <- <do something with the parameters>
+    return(result)
+}</code>
+**the <code>complex()</code> function works as follows:
+<code>complex(length.out = 0, real = numeric(), imaginary = numeric(), modulus = 1, argument = 0)</br>
+[1] 1+0i</code>
+
+'''Conclusions and Outlook''':
+I reviewed some key concepts for functions in R.  There were some interesting concepts about S3 but I think I'll come back to those later.
+
+
+
+
+=== 2.12 R Plots ===
+'''Date:''' Jan 25 2021 <br/>
+'''Time Estimated:''' 30 mins
+'''Time Used:''' 40 mins <br/>
+'''Objective:''' Learn how to create and manipulate plots in R<br/>
+'''Activities:'''
+*Read through the R Plots text and noted down some important things:
+**<code>rnorm</code> is the normal distribution
+
+'''Conclusions and Outlook''':
+I reviewed some key concepts for plots in R.  I have now come to the end of the "formal" R learning curve.  I'd like to say most of it was review but a lot of it was reminding myself of things I '''thought''' I knew off the top of my head.
+
+
+
+=== 2.12 R Coding Style ===
+'''& Intro to R (already done in BCH441)'''
+'''Date:''' Jan 25 2021 <br/>
+'''Time Estimated:''' 30 mins
+'''Time Used:''' 40 mins <br/>
+'''Objective:''' Learn how to create and manipulate plots in R<br/>
+'''Activities:'''
+*Read through the R Coding Style text and noted some important style rules I should remember to follow:
+**spaces between "words" in code
+**meaningful variables
+**closing brackets separate in loops and if statements (start a new line)
+**'''COMMENT YOUR CODE'''
+**Don't repeat code. USE FUNCTIONS
+**Remember to end your code or script with an <code>#[END]</code> comment
+
+'''Conclusions and Outlook''':
+Most of these I do.  I think the space one is hard to do at the moment, so I'm going to try to do that and not go back and insert spaces.
 
 
 
