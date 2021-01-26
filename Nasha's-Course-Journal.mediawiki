@@ -431,6 +431,28 @@ Most of these I do.  I think the space one is hard to do at the moment, so I'm g
 **Abstractions are concepts that map to biological entities in a meaningful way, which we can represent in a computer.
 **Once the abstraction is defined, it is simple to come up with additional rules ("formulas", or "algorithms") that can be used to compute properties and compare them.
 **An even bigger problem – something we encounter frequently in bioinformatics – is the stability of labels: if identifiers are not stable over time, cross-references to that identifier fail.
+**Some common abstractions of note:
+***Polymer - 20 Letter AA code
+***Molecular Interactions - Node-Edges Graph
+***Molecular Conformations - XYZ coords
+***Function - Ontology
+***Taxonomy - Hierarchy
+***Evolutionary Relationship - Tree
 
 '''Conclusions and Outlook''':
 This module was a good review of some key abstractions concepts.
+
+
+
+=== 3.2 Bioinformatics Databases ===
+'''Date:''' Jan 24 2021 <br/>
+'''Time Estimated:''' 10 mins
+'''Time Used:''' 10 mins <br/>
+'''Objective:''' Learn about abstractions for bioinformatics<br/>
+'''Activities:'''
+*I read the database notes and noted down some key concepts:
+**'''Primary Databases''' that report original experimental data are '''GenBank, PDB, PubMed, and dbEST'''
+**'''Secondary Databases'' that curate that data are '''SwissProt, RefSeq, PDBsum, UniGene, KEGG, and OMIM'''
+
+'''Conclusions and Outlook''':
+This module was a good reminder of what is original data and what is just a reiteration of it.
