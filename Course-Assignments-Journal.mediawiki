@@ -23,7 +23,7 @@ Since I've finished the setup and choosing the dataset, now I have to clean, nor
 '''Time Used:''' 20 minutes <br/>
 '''Objective:''' Choose a human cell dataset in GEO with good coverage, a suitable number of replicates, and an interesting experiment<br/>
 '''Activities:'''
-*I searched and chose a data set related to celiac disease. It has controls and disease patients tested but not true biological replicates so I'm wondering if this will be alright.  I think I'll pick another one just in case.  The other one I picked was one about circulating tumour cells in breast cancer.
+*I searched the GEO website (when I get the R Notebook working I'll use the GEOmetadb package in R) and chose a very recent data set related to celiac disease. It has controls and disease patients tested but not true biological replicates (multiple samples from the same patient) so I'm wondering if this will be alright.  I think I'll pick another one just in case.  The other one I picked was one about circulating tumour cells in breast cancer.
 *'''Update (Feb 17):''' The celiac disease one got approved, so I think I'll go with that one.
 **Link and accession of dataset: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146190 GSE146190]
 
