@@ -22,6 +22,7 @@ Will update...
 '''Objective:''' Choose a human cell dataset in GEO with good coverage, a suitable number of replicates, and an interesting experiment<br/>
 '''Activities:'''
 *I searched and chose a data set related to celiac disease. It has controls and disease patients tested but not true biological replicates so I'm wondering if this will be alright.  I think I'll pick another one just in case.  The other one I picked was one about circulating tumour cells in breast cancer.
+*'''Update:''' The celiac disease one got approved, so I think I'll go with that one.  The link [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146190 GSE146190]
 
 '''Conclusions and Outlook''':
-Hopefully, one of these datasets gets approved.  I like the experimental conditions of the celiac disease vs healthy cells one better because I think.
+I'm a little bit apprehensive but excited to see what results this dataset will yield.
