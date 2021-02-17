@@ -8,3 +8,10 @@ __TOC__
 '''Insight:''' This is my second course and in R and also my 3rd course that requires coding so I'm still quite a newbie to programming.  I've had to use R for another course I'm taking so I liked the transferrable knowledge.  In general I'm quite excited but a little bit apprehensive because coding doesn't come easily to me at all.  I suppose that's just a consequence of learning a new skill, though.  Only hard work can allow it to come "easily".  Side note: loving the emojis in MediaWiki.  I'm going to try to use them as much as I can 😃 .</br>
 
 📅 Jan 22 2021
+
+===Searching for a dataset in GEO===
+'''Context:''' My thoughts while beginning the first assignment </br>
+
+'''Insight:''' As I was browsing GEO for a dataset, I realized what was interesting about it was the issues with GEO's search parameters.  I'd always assumed all of these widely used databases and websites had pretty stringent rules as to what could be uploaded, or the terminology used but I suppose it makes more sense that there are many different words describing the same thing or something 1 word for many different things, as we saw with high-throughput sequencing.  I suppose that's more a consequence of the English language than anything.  There are so many different words you can use for one feeling, just like there are so many different words you can use to describe the parameters of these datasets.  But that's just my take on it.  I ended up choosing a fairly new dataset related to celiac disease (it hasn't gotten approved yet so 🤞 ) but I'm excited about it because I want to see if I can potentially draw some '''concrete''' conclusions from it based on my own analysis </br>
+
+📅 Feb 16 2021
