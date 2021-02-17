@@ -1,3 +1,27 @@
-= Course Assignments Journal =
-
 __TOC__
+
+== Assignment 1: Dataset Selection & Initial Processing ==
+
+=== 1.1 Docker and R Notebook Set-Up ===
+'''Date:''' Feb 16 2021 <br/>
+'''Time Estimated:''' 1 hr
+'''Time Used:''' 2 hr and counting... <br/>
+'''Objective:''' Get docker working and set up my R Notebook for this assignment<br/>
+'''Activities:'''
+*I'm having some....issues with docker.  Tried re-running/creating a new container -- NOTHING IS WORKING
+*It doesn't escape me that without Docker working, I can't start my R Notebook with the proper course container.
+*I'll come back to this tomorrow...I'm going to choose my dataset in the meantime.
+
+'''Conclusions and Outlook''':
+Will update...
+
+=== 1.2 Choosing a dataset in GEO ===
+'''Date:''' Feb 16 2021 <br/>
+'''Time Estimated:''' 1 hr
+'''Time Used:''' 20 minutes <br/>
+'''Objective:''' Choose a human cell dataset in GEO with good coverage, a suitable number of replicates, and an interesting experiment<br/>
+'''Activities:'''
+*I searched and chose a data set related to celiac disease. It has controls and disease patients tested but not true biological replicates so I'm wondering if this will be alright.  I think I'll pick another one just in case.  The other one I picked was one about circulating tumour cells in breast cancer.
+
+'''Conclusions and Outlook''':
+Hopefully, one of these datasets gets approved.  I like the experimental conditions of the celiac disease vs healthy cells one better because I think.
