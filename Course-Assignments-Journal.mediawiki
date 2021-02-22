@@ -29,3 +29,19 @@ Since I've finished the setup and choosing the dataset, now I have to clean, nor
 
 '''Conclusions and Outlook''':
 I'm a little bit apprehensive but excited to see what results this dataset will yield.
+
+
+=== 1.3 Cleaning dataset ===
+'''Date:''' Feb 21 2021 <br/>
+'''Time Estimated:''' 2 hr
+'''Time Used:''' 2 hr <br/>
+'''Objective:''' Clean and inspect my dataset in R<br/>
+'''Activities:'''
+*I inspected the initial look of my dataset and it looked like the rownames were the gene names and all of them were their Ensembl IDs.  Initially there were '''45728''' genes with expression values in the dataset, which after cleaning was whittled down to '''17825'''.
+*I had some error messages, particularly right at the end when filtering:
+**<code>Error in dimnames(x) <- dn : length of 'dimnames' [1] not equal to array extent </code> was an error I got when I tried to assign rownames to the <code>cpms</code> table created to use for filtering, so I just used the <code>$</code> sign instead of <code>[,1]</code> and that ended up working.
+**Another was a list of NA when I tried to find gene counts in the filtered data that were greater than 1, but that was because there were none.  I think this is fine because we were trying to filter OUT duplicates, but I'm still wondering if this is "normal".
+
+'''Conclusions and Outlook''':
+Cleaning the dataset went well (I think) because I saw a large reduction in genes and the frequencies of them were 1.  Now onto '''Normalization'''.
+
