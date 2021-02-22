@@ -45,3 +45,19 @@ I'm a little bit apprehensive but excited to see what results this dataset will 
 '''Conclusions and Outlook''':
 Cleaning the dataset went well (I think) because I saw a large reduction in genes and the frequencies of them were 1.  Now onto '''Normalization'''.
 
+=== 1.4 Normalizing and initial plotting of dataset ===
+'''Date:''' Feb 22 2021 <br/>
+'''Time Estimated:''' 2 hr
+'''Time Used:''' 2.5 hr <br/>
+'''Objective:''' Normalize the dataset with the appropriate normalization method and generate some preliminary plots<br/>
+'''Activities:'''
+*I went through the initial visualization of the data with just plotting a boxplot of the different samples.  I saw an interesting trend where the lower limit of the controls were consistently lower than the patient samples with celiac disease.
+*I was playing around with ggplot2 and trying to generate my own density plots but I'm not really sure if what I generated was statistically significant, but it was nice for visualization.
+*I generated an initial MDS plot with showed a left shift of all the celiac disease samples and a right shift of all the controls, so essentially a pretty clear delineation between the two types of samples.
+*When I calculated dispersion, '''I did not use include''' <code>samples$patients</code>, only <code>samples$cell_types</code> because
+**that was not significant for my data (because my data doesn't have different cell types from the same patient, each of them are separate) and
+**I kept getting this error message when I include patients: <code>No residual df: setting dispersion to NA</code>.  I searched this up and it has something to do with grouping the data, where I shouldn't have the same number of groups as the number of samples, which happens when I use the patients as a group (they are all different).  '''Will ask about this'''
+*Lastly, I plotted the dispersions in the BCV and Mean Variation graphs, which all looked good, in the sense that there were no trends that deviated from what would be expected.
+
+'''Conclusions and Outlook''':
+The dataset seems to be showing some clear differences between the controls and the celiac disease patients
