@@ -60,4 +60,18 @@ Cleaning the dataset went well (I think) because I saw a large reduction in gene
 *Lastly, I plotted the dispersions in the BCV and Mean Variation graphs, which all looked good, in the sense that there were no trends that deviated from what would be expected.
 
 '''Conclusions and Outlook''':
-The dataset seems to be showing some clear differences between the controls and the celiac disease patients
+The dataset seems to be showing some clear differences between the controls and the celiac disease patients.
+
+
+=== 1.5 Mapping the dataset to hgnc_symbols ===
+'''Date:''' Feb 23 2021 <br/>
+'''Time Estimated:''' 1.5 hr
+'''Time Used:''' 2 hr <br/>
+'''Objective:''' Map the normalized data to hgnc symbols and clean out the unmapped genes<br/>
+'''Activities:'''
+*I mapped my normalized counts to hgnc_symbols and found 605 genes that came up <code>NA</code> and something else interesting was 1439 genes that were an empty string, like so <code>""</code>.  It took some tinkering, but I was able to filter out this very specific type of outlier with the <code>identical()</code> function along with <code>as.character("")</code>.
+*I checked some of the <code>NA</code> and <code>""</code> genes in ensembl by manually searching them and a lot of them were long non-coding RNAs so I came to the conclusion those probably weren't very important.
+*I think I'll create the final normalized plots with this data and maybe create a separate data frame with the original non-normalized data and these genes only. 
+
+'''Conclusions and Outlook''':
+I've finished the bulk of the assignment, now I just need to format the R Notebook nicely with headers and descriptions.
