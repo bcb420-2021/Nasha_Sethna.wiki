@@ -15,3 +15,10 @@ __TOC__
 '''Insight:''' As I was browsing GEO for a dataset, I realized what was interesting about it was the issues with GEO's search parameters.  I'd always assumed all of these widely used databases and websites had pretty stringent rules as to what could be uploaded, or the terminology used but I suppose it makes more sense that there are many different words describing the same thing or something 1 word for many different things, as we saw with high-throughput sequencing.  I suppose that's more a consequence of the English language than anything.  There are so many different words you can use for one feeling, just like there are so many different words you can use to describe the parameters of these datasets.  But that's just my take on it.  I ended up choosing a fairly new dataset related to celiac disease (it hasn't gotten approved yet so 🤞 ) but I'm excited about it because I want to see if I can potentially draw some '''concrete''' conclusions from it based on my own analysis. </br>
 
 📅 Feb 16 2021
+
+===Differential expression analysis===
+'''Context:''' My thoughts while working on the second assignment, specifically how my dataset works with this analysis </br>
+
+'''Insight:''' At the beginning of the lectures for the second assignment, Prof Isserlin said the challenge of the assignment was choosing a dataset.  Interestingly enough I found it quite easy to find mine using some key words in the GEO advanced search and it seems to be working out decently well, based on the current analysis I've done where big chunks of genes are differentially expressed between my samples of celiac disease patients vs controls.  I think I got lucky because I chose a dataset that's fairly new (2020). That's no guarantee of quality but maybe it does factor in?  Also, the test conditions of the data are not very complicated, so to speak. There is only one factor, and that is the presence or absence of disease. Obviously patients' own genetic variation come into play, but in this case, they are not affecting the data very much, so all in all, this seems to be going well.  Let's see what happens after the Preliminary ORA 😄  </br>
+
+📅 Mar 15 2021
