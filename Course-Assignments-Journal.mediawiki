@@ -86,10 +86,25 @@ I've finished the bulk of the assignment, now I just need to format the R Notebo
 '''Objective:''' Create some heatmaps and find the best models and package for differential gene expression analysis for my dataset<br/>
 '''Activities:'''
 *I watched the lectures for differential gene expression analysis.  Some notes on my own analysis:
-**My 11 samples (6 celiac disease and 5 controls) only have the disease vs healthy variation between them.  So my model will only be using <code>samples$cell_type</code> where cell_type denotes either PED (celiac disease) or CTR (control).
+**My 11 samples (6 celiac disease and 5 controls) only have the disease vs healthy variation between them.  So my model will only be using <code>samples$cell_type</code> where cell_type denotes either PED (celiac disease) or CTR (control).  Furthermore, as I saw before, I can't estimate dispersion for a DGE list where the grouping equals the number of samples (all my patients are different, so if I were to group by patient there would be 11 groups of 11 samples).  This is the same for conducting differential gene expression analysis with limma.  I always get an error message that when googled, ends up telling me the same thing.
 **My limma analysis yielded '''5425 genes w/ P value < 0.05''' and '''2797 genes that passed correction'''
-***The heatmap for my limma analysis when taking both the sets of genes above looked promising, where genes that were highly expressed in control samples were weakly expressed in celiac disease patients and vice versa.  I may stick with the limma analysis but I'm going to do an EgdeR analysis using the exact test and compare.
+***The heatmap for my limma analysis when taking both the sets of genes above looked promising, where genes that were strongly expressed in control samples were weakly expressed in celiac disease patients and vice versa.  I may stick with the limma analysis but I'm going to do an EgdeR analysis using the exact test and compare.
 
 '''Conclusions and Outlook''':
 The data looks quite promising.  I was surprised to see such a clear delineation between control samples and celiac disease patients because I thought the patient genetics would get in the way, but in the top P value < 0.05 AND P value < 0.01 there were large blocks of differentially expressed genes between the 2 treatments.  Great start, and now onto the threshold over-representation analysis.
 
+
+=== 2.2 Choosing Genes for ORA ===
+'''Date:''' Mar 15 2021 <br/>
+'''Time Estimated:''' 1 hr
+'''Time Used:''' 1.5 hr <br/>
+'''Objective:''' Perform exact test and choose whether to use multiple-hypotheses-corrected from limma or edgeR exact test analysis <br/>
+'''Activities:'''
+*I looked up a tutorial on exact tests here: [https://www.r-bloggers.com/2020/09/exact-tests-and-plots-with-edger-basic-differential-expression-analysis/ Exact test tutorial]
+*The tutorial doesn't use a model design to estimate the dispersion of the DGE list, so I emailed the prof to ask if this was okay.
+*After running the exact test, the number of genes with a P-value < 0.05 was '''4755''' and the number of genes that passed correction was '''2926'''
+*I compared the results of the limma and exact test and there were about 3000 genes that overlapped between the two models where the P-value < 0.05.
+*I wasn't really sure which thresholded list to use because the limma one seemed to show less differential expression within cell type and the exact test seemed to show more variation within cell type.  I emailed the prof to ask if I should just use EdgeR on the principle that it's best for RNAseq. 
+
+'''Conclusions and Outlook''':
+Will update after email....
