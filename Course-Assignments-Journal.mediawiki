@@ -75,3 +75,21 @@ The dataset seems to be showing some clear differences between the controls and 
 
 '''Conclusions and Outlook''':
 I've finished the bulk of the assignment, now I just need to format the R Notebook nicely with headers and descriptions.
+
+
+== Assignment 2: Differential Gene Expression & Preliminary ORA ==
+
+=== 2.1 Differential Gene Expression Analysis ===
+'''Date:''' Mar 14 - 15 2021 <br/>
+'''Time Estimated:''' 2 hr
+'''Time Used:''' 3 hr <br/>
+'''Objective:''' Create some heatmaps and find the best models and package for differential gene expression analysis for my dataset<br/>
+'''Activities:'''
+*I watched the lectures for differential gene expression analysis.  Some notes on my own analysis:
+**My 11 samples (6 celiac disease and 5 controls) only have the disease vs healthy variation between them.  So my model will only be using <code>samples$cell_type</code> where cell_type denotes either PED (celiac disease) or CTR (control).
+**My limma analysis yielded '''5425 genes w/ P value < 0.05''' and '''2797 genes that passed correction'''
+***The heatmap for my limma analysis when taking both the sets of genes above looked promising, where genes that were highly expressed in control samples were weakly expressed in celiac disease patients and vice versa.  I may stick with the limma analysis but I'm going to do an EgdeR analysis using the exact test and compare.
+
+'''Conclusions and Outlook''':
+The data looks quite promising.  I was surprised to see such a clear delineation between control samples and celiac disease patients because I thought the patient genetics would get in the way, but in the top P value < 0.05 AND P value < 0.01 there were large blocks of differentially expressed genes between the 2 treatments.  Great start, and now onto the threshold over-representation analysis.
+
