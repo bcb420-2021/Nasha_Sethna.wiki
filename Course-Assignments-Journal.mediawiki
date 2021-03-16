@@ -107,4 +107,19 @@ The data looks quite promising.  I was surprised to see such a clear delineation
 *I wasn't really sure which thresholded list to use because the limma one seemed to show less differential expression within cell type and the exact test seemed to show more variation within cell type.  I emailed the prof to ask if I should just use EdgeR on the principle that it's best for RNAseq. 
 
 '''Conclusions and Outlook''':
-Will update after email....
+Will update after email....<br/>
+'''Update:''' Decided to go with the genes from the exact test because edgeR is optimized for RNA seq data. Onto the ORA now!
+
+
+=== 2.3 Preliminary ORA and Interpretations ===
+'''Date:''' Mar 15-16 2021 <br/>
+'''Time Estimated:''' 2 hr
+'''Time Used:''' 2 hr <br/>
+'''Objective:''' Find the up and downregulated genes in the dataset, do an over-representation analysis and interpret the results <br/>
+'''Activities:'''
+*I used the FDR values (adjusted P-values) to narrow down genes.  Because I found there were almost 3000 genes when I narrowed that down to FDR < 0.05, I decided to use a more stringent value of 0.01.
+*After using g:Profiler, I found that upregulated genes were enriched for processes relating to mitosis, specifically sister chromatid segregation and downregulated genes were enriched for processes relating to metabolism, specifically for carboxylic acids.
+*I'm not sure if these make the MOST sense.  The downregulated genes do, I suppose in the over-arching sense of downregulation metabolism because celiac disease stops digestion of gluten and gluten has carboxylic acid groups on it.  The upregulated ones could make sense if I find something relating to cell proliferation and gluten allergies.  Fingers crossed 🤞.
+
+'''Conclusions and Outlook''':
+The bulk of the assignment is done.  Now all I have to do is clean up the R Notebook and hopefully find some useful papers to explain the results of my analysis.  Overall, an interesting assignment, and I'm getting more familiar with working with RNA seq datasets and R in general 😀 .
