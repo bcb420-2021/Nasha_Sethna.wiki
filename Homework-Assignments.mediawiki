@@ -1,10 +1,10 @@
 __TOC__
 = 1. March 2nd - Annotation Resources =
 *'''What sort of data is it? What sort of information does it offer us?'''</br>
-dbSNP stands for the Single Nucleotide Polymorphism database.  What is interesting about this database is that it's data encapsulates all simple genetic polymorphisms, not specifically SNPs.  These simple genetic polymorphisms include deletion insertion polymorphisms (DIPs), retroposable element insertions, and short tandem repeats (STRs).  Each entry includes the surrounding sequence of the polymorphism, the frequency of occurrence, and the methods used to obtain the information.</br>
+dbSNP stands for the Single Nucleotide Polymorphism database.  What is interesting about this database is that it's data encapsulates all simple genetic polymorphisms, not specifically SNPs.  These simple genetic polymorphisms include deletion insertion polymorphisms (DIPs), retroposable element insertions, and short tandem repeats (STRs).  Each entry includes the surrounding sequence of the polymorphism, the frequency of occurrence, and the methods used to obtain the information.<br/>
 
 
-*'''When and where was it published? Was it published?'''</br>
+*'''When and where was it published? Was it published?'''<br/>
 dbSNP was established in August of 1999 in the United States, as a collaboration between NCBI and the National Human Genome Research Institute (NHGRI).  The earliest paper publication was on October 9th 2002, in the NCBI handbook.</br>
 
 *'''Is this annotation set updated regularly or is it a static source?'''</br>
@@ -22,6 +22,16 @@ dbSNP was established in August of 1999 in the United States, as a collaboration
 
 
 = 2. March 9th - G:profiler ORA =
+'''1. What is the top term returned in each data source?'''</br>
+*GO Biological Processes --> "immune response"
+*Reactome --> "Immune System"
+*WikiPathways --> "Allograft Rejection"
+'''2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)'''<br/>
+'''3. How many genes from our query are found in the above genesets?'''
+'''4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?'''
+'''5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''
+'''6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?'''
+
 
 = 3. March 23rd - GSEA Practice =
 
