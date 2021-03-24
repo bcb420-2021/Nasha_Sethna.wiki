@@ -1,22 +1,25 @@
 __TOC__
 = 1. March 2nd - Annotation Resources =
-*'''What sort of data is it? What sort of information does it offer us?'''</br>
+#'''What sort of data is it? What sort of information does it offer us?'''
+
 dbSNP stands for the Single Nucleotide Polymorphism database.  What is interesting about this database is that it's data encapsulates all simple genetic polymorphisms, not specifically SNPs.  These simple genetic polymorphisms include deletion insertion polymorphisms (DIPs), retroposable element insertions, and short tandem repeats (STRs).  Each entry includes the surrounding sequence of the polymorphism, the frequency of occurrence, and the methods used to obtain the information.</br>
 
 
-*'''When and where was it published? Was it published?'''</br>
-dbSNP was established in August of 1999 in the United States, as a collaboration between NCBI and the National Human Genome Research Institute (NHGRI).  The earliest paper publication was on October 9th 2002, in the NCBI handbook.</br>
+#'''When and where was it published? Was it published?'''
 
-*'''Is this annotation set updated regularly or is it a static source?'''</br>
+dbSNP was established in August of 1999 in the United States, as a collaboration between NCBI and the National Human Genome Research Institute (NHGRI).  The earliest paper publication was on October 9th 2002, in the NCBI handbook.
 
-
-*'''Where can I find this data? (link to the download web address or ftp site or publication where it can be found)'''</br>
+#'''Is this annotation set updated regularly or is it a static source?'''
 
 
-*'''How is the data formatted and released? Does it exist in some sort of standard file format?'''</br>
+
+#'''Where can I find this data? (link to the download web address or ftp site or publication where it can be found)'''
 
 
-*'''What identifiers are associated with these annotations?'''</br>
+#'''How is the data formatted and released? Does it exist in some sort of standard file format?'''
+
+
+#'''What identifiers are associated with these annotations?'''
 
 
 
