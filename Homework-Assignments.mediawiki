@@ -1,27 +1,29 @@
 __TOC__
 = 1. March 2nd - Annotation Resources =
-#'''What sort of data is it? What sort of information does it offer us?'''
+'''#What sort of data is it? What sort of information does it offer us?'''
 
 dbSNP stands for the Single Nucleotide Polymorphism database.  What is interesting about this database is that it's data encapsulates all simple genetic polymorphisms, not specifically SNPs.  These simple genetic polymorphisms include deletion insertion polymorphisms (DIPs), retroposable element insertions, and short tandem repeats (STRs).  Each entry includes the surrounding sequence of the polymorphism, the frequency of occurrence, and the methods used to obtain the information.</br>
 
 
-#'''When and where was it published? Was it published?'''
+'''#When and where was it published? Was it published?'''
 
 dbSNP was established in August of 1999 in the United States, as a collaboration between NCBI and the National Human Genome Research Institute (NHGRI).  The earliest paper publication was on October 9th 2002, in the NCBI handbook.
 
-#'''Is this annotation set updated regularly or is it a static source?'''
+'''#Is this annotation set updated regularly or is it a static source?'''
 
+This annotation dataset is updated irregularly, particularly when there are genomic assembly updates once genome projects are completed.
 
+'''#Where can I find this data? (link to the download web address or ftp site or publication where it can be found)'''
 
-#'''Where can I find this data? (link to the download web address or ftp site or publication where it can be found)'''
+[https://ftp.ncbi.nih.gov/snp/ SNP FTP site]
 
+'''#How is the data formatted and released? Does it exist in some sort of standard file format?'''
 
-#'''How is the data formatted and released? Does it exist in some sort of standard file format?'''
+The files from the FTP site exist in this format: <tablename>.bcp.gz. and these files can be opened in most spreadsheet programs, according to the handbook.
 
+'''#What identifiers are associated with these annotations?'''
 
-#'''What identifiers are associated with these annotations?'''
-
-
+Reference SNP (refSNP) cluster ID numbers (rs#), submitted SNP Accession numbers (ss#), local (or submitter) IDs, Celera IDs, Genbank accession numbers, and STS accession numbers.
 
 
 = 2. March 9th - G:profiler ORA =
