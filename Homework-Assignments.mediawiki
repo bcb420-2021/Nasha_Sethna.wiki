@@ -26,17 +26,17 @@ Reference SNP (refSNP) cluster ID numbers (rs#), submitted SNP Accession numbers
 
 
 = 2. March 9th - G:profiler ORA =
-'''1. What is the top term returned in each data source?'''</br>
+'''1. What is the top term returned in each data source?'''
 *GO Biological Processes --> "immune response"
 *Reactome --> "Immune System"
 *WikiPathways --> "Allograft Rejection"
 
-'''2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)'''</br>
+'''2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)'''
 *GO Biological Processes --> "immune response" --> 2326 (T)
 *Reactome --> "Immune System" --> 2116 (T)
 *WikiPathways --> "Allograft Rejection" --> 89 (T)
 
-'''3. How many genes from our query are found in the above genesets?'''</br>
+'''3. How many genes from our query are found in the above genesets?'''
 *GO Biological Processes --> "immune response" --> 283 (TnQ)
 *Reactome --> "Immune System" --> 222 (TnQ)
 *WikiPathways --> "Allograft Rejection" --> 33 (TnQ)
@@ -46,15 +46,15 @@ Reference SNP (refSNP) cluster ID numbers (rs#), submitted SNP Accession numbers
 *Reactome --> "Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell" --> 181 (T), 47 (TnQ)
 *WikiPathways --> "Allograft Rejection" --> 89 (T), 33 (TnQ) '''NO CHANGE HERE'''
 
-'''5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''</br>
+'''5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''
 
-This list most likely represents the immunoreactive subtype of high grade serous ovarian carcinomas</br>
+This list most likely represents the immunoreactive subtype of high grade serous ovarian carcinomas
 
-Source: Chen, G. M., Kannan, L., Geistlinger, L., Kofia, V., Safikhani, Z., Gendoo, D., Parmigiani, G., Birrer, M., Haibe-Kains, B., & Waldron, L. (2018). Consensus on Molecular Subtypes of High-Grade Serous Ovarian Carcinoma. Clinical cancer research : an official journal of the American Association for Cancer Research, 24(20), 5037–5047. https://doi.org/10.1158/1078-0432.CCR-18-0784</br>
+Source: Chen, G. M., Kannan, L., Geistlinger, L., Kofia, V., Safikhani, Z., Gendoo, D., Parmigiani, G., Birrer, M., Haibe-Kains, B., & Waldron, L. (2018). Consensus on Molecular Subtypes of High-Grade Serous Ovarian Carcinoma. Clinical cancer research : an official journal of the American Association for Cancer Research, 24(20), 5037–5047. https://doi.org/10.1158/1078-0432.CCR-18-0784
 
-'''6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?'''</br>
+'''6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?'''
 
-After looking through most of the top hits, no, TFEC is not found annotated in any of the pathways returned by G:profiler except from Electronic annotation (IEA).</br>
+After looking through most of the top hits, no, TFEC is not found annotated in any of the pathways returned by G:profiler except from Electronic annotation (IEA).
 
 
 = 3. March 23rd - GSEA Practice =
