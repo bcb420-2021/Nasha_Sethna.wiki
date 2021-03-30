@@ -123,3 +123,20 @@ Will update after email....<br/>
 
 '''Conclusions and Outlook''':
 The bulk of the assignment is done.  Now all I have to do is clean up the R Notebook and hopefully find some useful papers to explain the results of my analysis.  Overall, an interesting assignment, and I'm getting more familiar with working with RNA seq datasets and R in general 😀 .
+
+
+== Assignment 3: Dataset Pathway and Network Analysis ==
+
+=== 3.1 New Docker Container & Other Preparation ===
+'''Date:''' Mar 30 2021 <br/>
+'''Time Estimated:''' 2 hr
+'''Time Used:''' 3 hr <br/>
+'''Objective:''' Watch the lectures on Cytoscape, GSEA, and EM <br/>
+'''Activities:'''
+*I watched the lectures for Cytoscape, GSEA, and EM
+*I pulled the docker image with GSEA and EM
+*I ran into some issues when trying to create and run the container.  Important to note there shouldn't be a <code> : </code> before the path to the working directory
+*Finally I got the container to work and I put all the required files (ranked gene list, etc) into my working directory in RStudio of this container.
+
+'''Conclusions and Outlook''':
+All the concepts seem to make sense and now that I've got the docker container working, I can start with the GSEA 👍  
