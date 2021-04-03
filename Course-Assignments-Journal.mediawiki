@@ -139,4 +139,19 @@ The bulk of the assignment is done.  Now all I have to do is clean up the R Note
 *Finally I got the container to work and I put all the required files (ranked gene list, etc) into my working directory in RStudio of this container.
 
 '''Conclusions and Outlook''':
-All the concepts seem to make sense and now that I've got the docker container working, I can start with the GSEA 👍  
+All the concepts seem to make sense and now that I've got the docker container working, I can start with the GSEA 👍
+
+
+=== 3.2 GSEA Analysis and Cytoscape Visualization ===
+'''Date:''' Mar 30 2021 <br/>
+'''Time Estimated:''' 2 hr
+'''Time Used:''' 4 hr <br/>
+'''Objective:''' Perform t <br/>
+'''Activities:'''
+*I watched the lectures for Cytoscape, GSEA, and EM
+*I pulled the docker image with GSEA and EM
+*I ran into some issues when trying to create and run the container.  Important to note there shouldn't be a <code> : </code> before the path to the working directory
+*Finally I got the container to work and I put all the required files (ranked gene list, etc) into my working directory in RStudio of this container.
+
+'''Conclusions and Outlook''':
+All the concepts seem to make sense and now that I've got the docker container working, I can start with the GSEA 👍   
