@@ -142,16 +142,19 @@ The bulk of the assignment is done.  Now all I have to do is clean up the R Note
 All the concepts seem to make sense and now that I've got the docker container working, I can start with the GSEA 👍
 
 
-=== 3.2 GSEA Analysis and Cytoscape Visualization ===
-'''Date:''' Mar 30 2021 <br/>
+=== 3.2 GSEA and Cytoscape Visualization ===
+'''Date:''' April 2 2021 <br/>
 '''Time Estimated:''' 2 hr
-'''Time Used:''' 4 hr <br/>
-'''Objective:''' Perform t <br/>
+'''Time Used:''' 5 hr <br/>
+'''Objective:''' Perform non-thresholded geneset enrichment analysis and visualize this in Cytoscape using EnrichmentMap <br/>
 '''Activities:'''
-*I watched the lectures for Cytoscape, GSEA, and EM
-*I pulled the docker image with GSEA and EM
-*I ran into some issues when trying to create and run the container.  Important to note there shouldn't be a <code> : </code> before the path to the working directory
-*Finally I got the container to work and I put all the required files (ranked gene list, etc) into my working directory in RStudio of this container.
+*I performed my non-thresholded GSEA using the protocol from the Bader lab site: [https://baderlab.github.io/Cytoscape_workflows/EnrichmentMapPipeline/Protocol2_createEM.html Bader Lab Enrichment Analysis Pipeline]
+*Some important things to note down about my process:
+**I changed the extension of <code>ced_ranked_genelist.txt</code> from Assignment 2 to <code>ced_ranked_genelist.rnk</code>.  I didn't know if this was necessary, but the protocol did specify the need for a <code>.rnk</code> file and I looked up how a rank file should be formatted here: [https://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/Data_formats#RNK:_Ranked_list_file_format_.28.2A.rnk.29 Info on .rnk files] and it looked like the .txt file, so changing the extension seemed fine? Either way, I looked at the results of the GSEA and it ignored the .rnk and used the "original" format anyway so I guess no harm done? 🤔 
+**I used <code>Supplementary_Table3_Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt</code> as my pathways file.  Its the most up to date human pathways file on the Bader lab site that doesn't have electronic annotations
+**I had some issues with the final step of creating an EM using RCy3, specifically with this error message: <code>The system cannot find the path specified</code>.  I tried troubleshooting this for about 1.5 hrs but after a while, I just resolved to create the EM right in Cytoscape
+**I read the parameters in the <code>em_command</code> in the protocol and inserted the proper files and changed parameters where needed.  I used the Supplementary Table 3 .gmt file again to create this EM because it would create a less filtered map, perhaps more biologically accurate.
+*After the above, I inspected my GSEA results and the positively and negatively regulated processes correlated with those from the G:Profiler thresholded analysis done in Assignment 2, which I was able to justify decently well using literature searches.
 
 '''Conclusions and Outlook''':
-All the concepts seem to make sense and now that I've got the docker container working, I can start with the GSEA 👍   
+I'm going to rewacth the Cytoscape and EM tutorials to figure out how I can better analyze the data and start working on my post-analysis
