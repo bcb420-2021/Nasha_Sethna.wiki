@@ -58,13 +58,40 @@ After looking through most of the top hits, no, TFEC is not found annotated in a
 
 
 = 3. March 23rd - GSEA Practice =
+
+Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes(mesenchymal genes have positive scores, immunoreactive have negative scores). perform a GSEA preranked analysis using the following parameters:
+*mesenchymal vs immuno rank file
+*genesets from the baderlab geneset collection from March 1, 2021 containing GO biological process, no IEA and pathways.
+*maximum geneset size of 200
+*minimum geneset size of 15
+*gene set permutation
+
 '''1. Explain the reasons for using each of the above parameters.'''
+*Using the most up-to-date geneset collection makes sense as the most up-to-date data is probably the best.  Not using electronically annotated pathways ensures accuracy because we want to limit the analysis to "real" data.
+*The maximum and minimum geneset sizes are mostly for computational purposes as well as limiting the specificity of the genesets returned.  If you were to include genesets of all sizes, it would likely take a very long time to compute the GSEA and there would likely be a lot of biologically irrelevant genesets in there due to genesets of very large sizes being enriched for functions not biologically relevant to your analysis.
+*The geneset permutation test helps with the accuracy of the geneset scores, particular the normalized enrichment score, by randomizing the genes in your genesets and checking the NES accordingly to allow for the most accurate GSEA results.
 
 '''2. What is the top gene set returned for the Mesenchymal sub type?  What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:'''
+*Geneset for Mesenchymal sub type: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+*Geneset for Immunoreactive subtype: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
 
 '''i. What is its pvalue, ES, NES and FDR associated with it.'''
+*Mesenchymal:
+**pvalue = 0.00
+**ES = 0.8635254
+**NES = 2.5444539
+**FDR = 0.00
+
+*Immunoreactive:
+**pvalue = 0.00
+**ES = -0.85694104
+**NES = -2.8643172
+**FDR = 0.00
 
 '''ii. How many genes in its leading edge?'''
+*Mesenchymal: 82
+*Immunoreactive: 58
 
 ''' iii. What is the top gene associated with this geneset.'''
-
+*Mesenchymal: FBN1
+*Immunoreactive: PROCR
