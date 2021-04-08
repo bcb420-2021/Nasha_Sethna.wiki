@@ -94,4 +94,4 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 
 ''' iii. What is the top gene associated with this geneset.'''
 *Mesenchymal: FBN1
-*Immunoreactive: PROCR
+*Immunoreactive: GBP4
