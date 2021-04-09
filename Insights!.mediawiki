@@ -29,3 +29,14 @@ __TOC__
 '''Insight:''' After finishing my second assignment, particularly after doing the ORA using G:profiler and comparing it to the paper associated with my dataset, I noticed that I was getting biological pathways and terms that made sense but were not discussed in the paper.  I resolved this was because the paper used multiple RNA sequencing datasets in addition to the specific one I used and perhaps the analysis of those yielded more comprehensive results.  However, I also found myself wondering if I had done the ORA wrong, particularly if I had been too stringent using a P-value of 0.01 to narrow down genes that had been upregulated and downregulated in the expression analysis.  I know that P-values are sometimes arbitrary, though I suppose I don't really know HOW arbitrary because that's probably for the statisticians to determine, but as I did more tests in the assignment, I wondered about the P-value threshold I'd selected.  Interestingly enough, the authors of the paper associated with my dataset used an even more stringent P-value threshold of  5 × 10^−6.  Anyway, the second assignment went well and I did get some promising results from the ORA, particularly the upregulation of biological process (mitosis) associated with the disease in my dataset.  This makes me optimistic about the results of Assignment 3! 😄 
 
 📅 Mar 23 2021
+
+
+===Data loss and but trying to end on a good note===
+'''Context:''' . </br>
+
+'''Insight:''' So... my hard drive failed and I lost a bunch of data 😞 .  The irony that we covered this in the prep for the course doesn't escape me.  One part of it really stuck in my head -- "3 of your classmates this year will lose their data from hard drive failures".  Guess I ended up being one of the 3 🤷‍♀️ .  It really did make me aware of how the worst things happen at the most inopportune times.  I used to use an external drive to back up my data, but now I'm using a cloud-based back up which saves everything as soon as I've modified it, which takes a load off my shoulders.  It's disappointing that I had to lose my data to start doing that but better late than never, I suppose.  
+
+In other news, I'm almost done with the 3rd Assignment and the results are looking promising.  I'm able to justify a lot of the results using external literature and there is a clear difference between my controls and celiac disease reads.  All in all, I'd say this course was very interesting and I've definitely learned a lot.
+
+📅 Apr 9 2021
+
