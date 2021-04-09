@@ -158,3 +158,21 @@ All the concepts seem to make sense and now that I've got the docker container w
 
 '''Conclusions and Outlook''':
 I'm going to rewacth the Cytoscape and EM tutorials to figure out how I can better analyze the data and start working on my post-analysis
+
+
+=== 3.3 EM Analysis and Post-Analysis ===
+'''Date:''' April 8-9 2021 <br/>
+'''Time Estimated:''' 3 hr
+'''Time Used:''' 5 hr <br/>
+'''Objective:''' Analyze the Enrichment Map and  <br/>
+'''Activities:'''
+*'''NOTE: MY HARD DRIVE FAILED AND I REDID THE ABOVE 2 PARTS OF THE ASSIGNMENT OVER AGAIN.  MY PROCESS REMAINED THE SAME'''
+*I analyzed my EM in Cytoscape over again.  Some things to note:
+**My resulting map had '''306 nodes and 1520 edges'''
+**A lot of gene sets were connected by only 1-5 edges, resulting in quite a "broken" map, but there were 2 large clusters of interconnected genesets that were enriched for processes that were very similar to the G:profiler (upregulation of cell-division-related genes and downregulation of genes involved in metabolism)
+*I decided to add a post-analysis to my network using the nutraceuticals signature geneset from DrugBank.  I thought this would very interesting because the celiac disease doesn't actually have a drug that can "cure" it yet (everything is mostly still in the trial phase), so I thought there could be some nutraceuticals that would be prescribed.  Sure enough, the ones in the post-analysis were ones that are often prescribed:
+**Namely, there were Vitamin B and A derivates associated with the downregulated genesets, and I was able to find websites that corroborated that celiac disease patients were often deficient in Vitamin A, B and others and that doctors would sometimes prescribe them supplements to help ease the symptoms of their gluten allergy --> interesting!
+*Lastly, I'm in the process of organizing all of these findings and tidying up my R Notebook -- and then I submit!
+
+'''Conclusions and Outlook''':
+As I finish off the last of my analyses, I'm very pleased with how these assignments turned out.  I was able to actually find some interesting results while also learning more about programming and bioinformatics in general.  All in all, a good experience 😁 .
